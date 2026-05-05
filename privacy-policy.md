@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective Date: [ADD DATE]
+Effective Date: 05 May 2026
 
 ---
 
@@ -46,7 +46,7 @@ We may update this Privacy Policy from time to time.
 ---
 
 ## Contact
-Email: [YOUR EMAIL]
+Email: ishapesolution@gmail.com
 
 ---
 
